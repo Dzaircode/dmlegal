@@ -1,9 +1,9 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>DM Legal — Premier Law Firm in Ras Al Khaimah, UAE</title>
+  <title>DM Legal â€” Premier Law Firm in Ras Al Khaimah, UAE</title>
   <meta name="description" content="DM Legal is a global, client-focused law firm based in Ras Al Khaimah, UAE. We offer corporate, criminal, commercial, family, and immigration legal services across the Middle East, Europe, and beyond.">
   <meta name="keywords" content="law firm UAE, lawyers Ras Al Khaimah, corporate law UAE, legal services UAE, DM Legal, UAE attorney, international law firm">
   <meta name="robots" content="index, follow">
@@ -12,13 +12,13 @@
   <!-- Open Graph -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.dmlegal.com/">
-  <meta property="og:title" content="DM Legal — Premier Law Firm in Ras Al Khaimah, UAE">
+  <meta property="og:title" content="DM Legal â€” Premier Law Firm in Ras Al Khaimah, UAE">
   <meta property="og:description" content="DM Legal is a global, client-focused law firm based in Ras Al Khaimah, UAE. Corporate, criminal, commercial, family, and immigration legal services.">
   <meta property="og:image" content="https://www.dmlegal.com/assets/img/logo/logo.png">
   <meta property="og:site_name" content="DM Legal">
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="DM Legal — Premier Law Firm in Ras Al Khaimah, UAE">
+  <meta name="twitter:title" content="DM Legal â€” Premier Law Firm in Ras Al Khaimah, UAE">
   <meta name="twitter:description" content="DM Legal is a global, client-focused law firm based in Ras Al Khaimah, UAE.">
   <meta name="twitter:image" content="https://www.dmlegal.com/assets/img/logo/logo.png">
   <!-- Structured Data -->
@@ -38,7 +38,7 @@
 </head>
 <body>
 
-<!-- ══ NAVBAR ══ -->
+<!-- â•â• NAVBAR â•â• -->
 <header class="site-header" id="siteHeader">
   <div class="container">
     <div class="nav-inner">
@@ -89,7 +89,7 @@
 
 <main>
 
-  <!-- ══ HERO ══ -->
+  <!-- â•â• HERO â•â• -->
   <section class="hero-section">
     <video class="hero-video" autoplay muted loop playsinline>
       <source src="assets/img/hero/video.mp4" type="video/mp4">
@@ -106,11 +106,11 @@
     </div>
     <div class="hero-loc">
       <div class="hero-loc-line"></div>
-      <span class="hero-loc-text" data-key="hero-loc">Ras Al Khaimah · UAE</span>
+      <span class="hero-loc-text" data-key="hero-loc">Ras Al Khaimah Â· UAE</span>
     </div>
   </section>
 
-  <!-- ══ ABOUT / UAE SECTION ══ -->
+  <!-- â•â• ABOUT / UAE SECTION â•â• -->
   <section class="about-section section-padding">
     <div class="container">
       <div class="two-col">
@@ -138,7 +138,7 @@
     </div>
   </section>
 
-  <!-- ══ WHO WE ARE ══ -->
+  <!-- â•â• WHO WE ARE â•â• -->
   <section class="about-section section-padding">
     <div class="container">
       <div class="two-col">
@@ -171,7 +171,7 @@
     </div>
   </section>
 
-  <!-- ══ SERVICES PREVIEW ══ -->
+  <!-- â•â• SERVICES PREVIEW â•â• -->
   <section class="services-section section-padding">
     <div class="container">
       <div class="text-center section-header" data-aos="fade">
@@ -225,7 +225,7 @@
 
 
 
-  <!-- ══ NEWS PREVIEW ══ -->
+  <!-- â•â• NEWS PREVIEW â•â• -->
   <section class="news-section section-padding">
     <div class="container">
       <div class="news-section-header" data-aos="fade">
@@ -245,7 +245,7 @@
     </div>
   </section>
 
-  <!-- ══ CTA STRIP ══ -->
+  <!-- â•â• CTA STRIP â•â• -->
   <section class="cta-strip">
     <div class="container" data-aos="fade">
       <span class="section-label" data-key="get-in-touch-label">GET IN TOUCH</span>
@@ -258,7 +258,7 @@
 
 </main>
 
-<!-- ══ FOOTER ══ -->
+<!-- â•â• FOOTER â•â• -->
 <footer class="site-footer">
   <div class="container">
     <div class="footer-inner">
@@ -339,7 +339,6 @@
     AOS.init({ duration: 800, once: false, easing: 'ease-out-cubic', offset: 60 });
   });
 </script>
-<script src="assets/js/translations.js"></script>
 
 <script>
 (async function loadHomePosts() {
@@ -352,7 +351,7 @@
 
   function buildCards(posts, lang) {
     const isRTL   = lang === 'ar';
-    const readMore = lang === 'fr' ? 'Lire la suite  ' : lang === 'ar' ? 'اقرأ المزيد  ' : 'Read More  ';
+    const readMore = lang === 'fr' ? 'Lire la suite  ' : lang === 'ar' ? 'Ø§Ù‚Ø±Ø£ Ø§Ù„Ù…Ø²ÙŠØ¯  ' : 'Read More  ';
 
     return posts.map((post, i) => {
       const title   = post[`title_${lang}`]   || post.title   || 'Untitled';
@@ -369,7 +368,7 @@
         : '';
       const catLabel = post.category
         ? post.category.replace(/-/g, ' ').replace(/\b\w/g, c => c.toUpperCase())
-        : (lang === 'fr' ? 'Juridique' : lang === 'ar' ? 'قانوني' : 'Legal Insight');
+        : (lang === 'fr' ? 'Juridique' : lang === 'ar' ? 'Ù‚Ø§Ù†ÙˆÙ†ÙŠ' : 'Legal Insight');
 
       return `
         <article class="blog-card" data-aos="fade-up" data-aos-delay="${i * 100}" dir="${isRTL ? 'rtl' : 'ltr'}">

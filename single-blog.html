@@ -1,18 +1,18 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Legal Article — DM Legal | UAE Law Insights</title>
-  <meta name="description" content="Read in-depth legal articles and insights from DM Legal — a global law firm based in Ras Al Khaimah, UAE. Expert analysis on UAE law, international regulations, and legal trends.">
+  <title>Legal Article â€” DM Legal | UAE Law Insights</title>
+  <meta name="description" content="Read in-depth legal articles and insights from DM Legal â€” a global law firm based in Ras Al Khaimah, UAE. Expert analysis on UAE law, international regulations, and legal trends.">
   <meta name="robots" content="index, follow">
   <meta name="author" content="DM Legal">
   <meta property="og:type" content="article">
-  <meta property="og:title" content="Legal Article — DM Legal | UAE Law Insights">
+  <meta property="og:title" content="Legal Article â€” DM Legal | UAE Law Insights">
   <meta property="og:description" content="In-depth legal articles and insights from DM Legal on UAE law and international legal trends.">
   <meta property="og:image" content="https://www.dmlegal.com/assets/img/logo/logo.png">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Legal Article — DM Legal">
+  <meta name="twitter:title" content="Legal Article â€” DM Legal">
   <meta name="twitter:description" content="In-depth legal insights from DM Legal on UAE law and international trends.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -49,7 +49,7 @@
 </head>
 <body>
 
-<!-- ══ NAVBAR ══ -->
+<!-- â•â• NAVBAR â•â• -->
 <header class="site-header" id="siteHeader">
   <div class="container">
     <div class="nav-inner">
@@ -92,22 +92,22 @@
   </nav>
 </header>
 
-<!-- ══ ARTICLE ══ -->
+<!-- â•â• ARTICLE â•â• -->
 <main class="article-main">
   <div class="container">
     <div class="article-layout">
 
       <!-- Article Body -->
       <div>
-        <a href="blog.html" class="back-link">← Back to Insights</a>
+        <a href="blog.html" class="back-link">â† Back to Insights</a>
         <div class="article-meta">
           <span class="article-cat">Legal Insight</span>
-          <span id="articleDate">Loading…</span>
+          <span id="articleDate">Loadingâ€¦</span>
         </div>
-        <h1 id="articleTitle">Loading article…</h1>
-        <div class="article-img-placeholder" style="display:flex">Legal Intelligence · DM Legal</div>
+        <h1 id="articleTitle">Loading articleâ€¦</h1>
+        <div class="article-img-placeholder" style="display:flex">Legal Intelligence Â· DM Legal</div>
         <div id="articleContent">
-          <p class="loading-text">Loading content…</p>
+          <p class="loading-text">Loading contentâ€¦</p>
         </div>
 
       </div>
@@ -131,7 +131,7 @@
   </div>
 </main>
 
-<!-- ══ FOOTER ══ -->
+<!-- â•â• FOOTER â•â• -->
 <footer class="site-footer">
   <div class="container">
     <div class="footer-inner">
@@ -168,13 +168,12 @@
   </div>
 </footer>
 
-<!-- ══ SCRIPTS ══ -->
-<script src="assets/js/translations.js"></script>
+<!-- â•â• SCRIPTS â•â• -->
 
 <script>
-// ─────────────────────────────────────────────
+// â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 // CONFIG
-// ─────────────────────────────────────────────
+// â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 const SANITY_PROJECT = "1rdqxnwm";
 const SANITY_DATASET = "production";
 const CLAUDE_MODEL   = "claude-sonnet-4-20250514";
@@ -182,9 +181,9 @@ const CLAUDE_MODEL   = "claude-sonnet-4-20250514";
 const params = new URLSearchParams(window.location.search);
 const slug   = params.get("slug");
 
-// ─────────────────────────────────────────────
+// â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 // HELPERS
-// ─────────────────────────────────────────────
+// â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 function getLang() {
   return localStorage.getItem('dm-lang') || 'en';
 }
@@ -194,11 +193,11 @@ function setLoadingState(message) {
     `<p class="translation-loading">${message}</p>`;
 }
 
-// ─────────────────────────────────────────────
+// â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 // PORTABLE TEXT   HTML RENDERER
 // Handles Sanity's block structure from your schema:
-// { _type:"block", style:"normal"|"h1"…, children:[{_type:"span", marks:[], text:"…"}] }
-// ─────────────────────────────────────────────
+// { _type:"block", style:"normal"|"h1"â€¦, children:[{_type:"span", marks:[], text:"â€¦"}] }
+// â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 function renderPortableText(blocks) {
   if (!blocks || !Array.isArray(blocks)) return '<p>Content unavailable.</p>';
 
@@ -279,9 +278,9 @@ function escapeHtml(str) {
     .replace(/"/g, '&quot;');
 }
 
-// ─────────────────────────────────────────────
+// â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 // RENDER
-// ─────────────────────────────────────────────
+// â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 function renderArticle(data, lang) {
   const isRTL = lang === 'ar';
 
@@ -295,7 +294,7 @@ function renderArticle(data, lang) {
 
   // Update page title + meta
   document.getElementById('articleTitle').textContent = title || 'Untitled';
-  document.title = (title || 'Article') + ' — DM Legal';
+  document.title = (title || 'Article') + ' â€” DM Legal';
 
   // Date
   if (data.publishedAt) {
@@ -342,9 +341,9 @@ function renderArticle(data, lang) {
   }
 }
 
-// ─────────────────────────────────────────────
+// â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 // TRANSLATE via Claude API
-// ─────────────────────────────────────────────
+// â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 async function translateArticle(data, lang) {
   const cacheKey = `dml-article-${slug || 'default'}-${lang}`;
 
@@ -360,7 +359,7 @@ async function translateArticle(data, lang) {
   } catch(e) {}
 
   const langLabel = lang === 'fr' ? 'French' : 'Arabic';
-  setLoadingState(`Translating article to ${langLabel}…`);
+  setLoadingState(`Translating article to ${langLabel}â€¦`);
 
   try {
     const response = await fetch('https://api.anthropic.com/v1/messages', {
@@ -373,7 +372,7 @@ async function translateArticle(data, lang) {
           role: 'user',
           content: `You are a professional legal translator. Translate the following legal article title and body into ${langLabel}.
 
-Return ONLY a valid JSON object — no markdown, no explanation, no code fences — in this exact format:
+Return ONLY a valid JSON object â€” no markdown, no explanation, no code fences â€” in this exact format:
 {"title":"...","content":"..."}
 
 The "content" value must be plain paragraphs separated by double newlines (\\n\\n). Do not use HTML tags.
@@ -406,20 +405,20 @@ ${data.content || (data.body ? data.body.map(b => (b.children||[]).map(s=>s.text
     // Graceful fallback: show English with a notice
     data[`title_${lang}`]   = data.title;
     data[`content_${lang}`] = data.content +
-      '\n\n[Translation unavailable — displaying original English version.]';
+      '\n\n[Translation unavailable â€” displaying original English version.]';
   }
 }
 
-// ─────────────────────────────────────────────
+// â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 // RECENT POSTS SIDEBAR
-// ─────────────────────────────────────────────
+// â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 async function loadRecentPosts() {
-  const icons = ['📋', '⚖️', '🏦', '📜', '🌐'];
+  const icons = ['ðŸ“‹', 'âš–ï¸', 'ðŸ¦', 'ðŸ“œ', 'ðŸŒ'];
   const lang  = getLang();
 
   const recentTitle = document.getElementById('recentTitle');
   if (recentTitle) {
-    recentTitle.textContent = lang === 'fr' ? 'Articles Récents' : lang === 'ar' ? 'مقالات حديثة' : 'Recent Articles';
+    recentTitle.textContent = lang === 'fr' ? 'Articles RÃ©cents' : lang === 'ar' ? 'Ù…Ù‚Ø§Ù„Ø§Øª Ø­Ø¯ÙŠØ«Ø©' : 'Recent Articles';
   }
 
   try {
@@ -467,9 +466,9 @@ async function loadRecentPosts() {
   }
 }
 
-// ─────────────────────────────────────────────
+// â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 // LOAD FROM SANITY
-// ─────────────────────────────────────────────
+// â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 async function loadArticle() {
   let articleData = null;
 
@@ -509,7 +508,7 @@ async function loadArticle() {
     }
 
   } else {
-    // No slug in URL — auto-load the most recent post
+    // No slug in URL â€” auto-load the most recent post
     try {
       const latestQuery = encodeURIComponent(
         `*[_type=="post"] | order(publishedAt desc)[0]{
@@ -562,9 +561,9 @@ async function loadArticle() {
   renderArticle(articleData, lang);
 }
 
-// ─────────────────────────────────────────────
+// â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 // HOOK INTO EXISTING changeLanguage
-// ─────────────────────────────────────────────
+// â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 document.addEventListener('DOMContentLoaded', function () {
   // Navbar scroll + toggle (unchanged)
   const header = document.getElementById('siteHeader');
@@ -575,7 +574,6 @@ document.addEventListener('DOMContentLoaded', function () {
   });
 
   // Wrap changeLanguage to also re-render the article
-  // translations.js defines changeLanguage — we extend it here
   const _origChangeLang = window.changeLanguage;
   window.changeLanguage = async function (lang) {
     // Run the original UI translations first
